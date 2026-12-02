@@ -16,7 +16,7 @@ lab:
 
 ### Task 1.1 - Power Platform Admin Center
 
-Before you start the lab exercises, you must create a development environment for you to work in.
+Before you start the lab exercises, you must create a sandbox environment for you to work in.
 
 1. Open a web browser, navigate to `https://admin.powerplatform.microsoft.com/manage/environments`, and sign in using your credentials for this exercise.
 
@@ -35,7 +35,7 @@ Before you start the lab exercises, you must create a development environment fo
 ### Task 1.3 - Create a new environment
 
 1. In the **Environments** page, select **+ New** to create a new environment with the following settings:
-   - **Type**: Trial
+   - **Type**: Sandbox
    - **Macro Region Geography**: North America
    - **Name**: *Your name*
 
@@ -46,11 +46,13 @@ Before you start the lab exercises, you must create a development environment fo
    - **Make this a Managed Environment**: No
    - **Get new features early**: No
    - **Add a Dataverse data store?**: Yes
+   - **Pay-as-you-go with Azure?**: No
    
 1. Select **Next** and in the **Add Dataverse** section:
    - **Language**: English (United States)
    - **Currency**: USD ($)
    - **Security group**: None
+   - **Enable Dynamics 365 apps?**: No
    - **Deploy sample apps and data?**: No
 
 1. Select **Save** and wait until the state of your environment is **Ready** (you can use the **Refresh** button to update the display).
