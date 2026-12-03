@@ -15,7 +15,7 @@ lab:
 
 ## Scenario
 
-In this exercise, you create the **Contoso Benefits Assistant**, an agent powered by the GitHub Copilot harness. You add company and government knowledge sources, define the agent's behavior, configure its opening experience, and refine one instruction after testing.
+In this exercise, you create the **Contoso Benefits Assistant**, an agent powered by the Microsoft Copilot harness. You add company and government knowledge sources, define the agent's behavior, configure its opening experience, and refine one instruction after testing.
 
 This exercise takes approximately **40 minutes** to complete.
 
@@ -44,7 +44,7 @@ To complete this exercise, you need:
 - Access to a solution in the environment if your organization requires agents to be created in a solution.
 
 > [!NOTE]
-> Building and testing an agent powered by the GitHub Copilot harness might consume Copilot Credits.
+> Building and testing an agent powered by the Microsoft Copilot harness might consume Copilot Credits.
 
 ## Exercise 1 - Prepare the benefits guide
 
