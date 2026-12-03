@@ -159,6 +159,16 @@ In this exercise, you create a workflow that sends a message to Microsoft Teams.
 
 1. For **Team**, select a team from the list, for example, **Contoso**.
 
+   > [!NOTE]
+   > If the team isn't listed, create a team in Microsoft Teams:
+   >
+   > 1. Go to [Microsoft Teams](https://teams.cloud.microsoft) at `https://teams.cloud.microsoft`.
+   > 1. Select **See all your teams**, and then select **Create team**.
+   > 1. Enter `Contoso` as the team name and `General` as the channel name.
+   > 1. Select **Create**.
+   > 1. If prompted, to add members to the team, select **Skip**.
+   > 1. Return to Copilot Studio and select the new team from the **Team** list.
+
 1. For **Channel**, select a channel from the list, for example, **General**.
 
 1. For *Message* (or *Adaptive Card*, if displayed), use **Dynamic Content** to select **Task Summary**.
@@ -177,7 +187,7 @@ In this exercise, you create a workflow that sends a message to Microsoft Teams.
 
    ![Screenshot of the response action in the workflow.](../media/workflow-response-action.png)
 
-1. Select **Save draft** near the upper-right of the page.
+1. Select **Save draft** near thhe upper-right of the page.
 
 1. Select **Publish** near the upper-right of the page.
 
@@ -187,13 +197,13 @@ In this exercise, you create a workflow that sends a message to Microsoft Teams.
 
 1. Select **Agents** from the left navigation pane.
 
-1. Open the **Task Analysis** agent.
+1. Open the **Analyze Task Agent**.
 
 1. Select the **Tools** tab.
 
 1. Select **+ Add a tool**. In some experiences, this option appears as **+ New tool**.
 
-1. In the **Add tool** dialog, select the **Flow** filter.
+1. In the **Add tool** dialog, select the **Flow** filter. In some experiences, this option appears as **Workflows**.
 
    ![Screenshot of adding a workflow as a tool.](../media/workflow-add-tool.png)
 
@@ -436,7 +446,7 @@ In this exercise, you will use Copilot to create a topic from a description, cre
 
 1. Select **Agents** from the left navigation pane.
 
-1. Open the **Task Analysis** agent.
+1. Open the **Analyze Task Agent**.
 
 1. Select the **Topics** tab.
 
@@ -462,13 +472,13 @@ In this exercise, you will use Copilot to create a topic from a description, cre
 
 1. Select **Agents** from the left navigation pane.
 
-1. Open the **Task Analysis** agent.
+1. Open the **Analyze Task Agent**.
 
 1. Select the **Tools** tab.
 
 1. Select **+ Add a tool**.
 
-1. In the **Add tool** dialog, select the **Flow** filter.
+1. In the **Add tool** dialog, select the **Flow** filter. In some experiences, this option appears as **Workflows**.
 
 1. Select the **Get Task List** workflow.
 
