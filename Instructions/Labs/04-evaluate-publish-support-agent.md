@@ -42,13 +42,13 @@ To complete this exercise, you need:
 
 - A Microsoft Entra work or school account.
 - [Access to Microsoft Copilot Studio](https://learn.microsoft.com/microsoft-copilot-studio/requirements-licensing-subscriptions).
-- Permission to create and publish two agents powered by the GitHub Copilot harness in the same Power Platform environment.
+- Permission to create and publish two agents powered by the Microsoft Copilot harness in the same Power Platform environment.
 - Access to the **Evaluate** feature, including the **Classification** and **Capability use** test methods. Evaluate is in production-ready preview. Confirm with your instructor or administrator that these methods are enabled for your agent in your environment before you begin Exercise 2.
 - A Microsoft Teams account to validate the agent after publishing.
 - Permission to install the agent for yourself or access to an administrator who can approve the agent after you publish it.
 
 > [!NOTE]
-> Building, testing, and evaluating an agent powered by the GitHub Copilot harness may consume Copilot Credits. Check with your administrator if you're uncertain about your organization's credit balance before starting.
+> Building, testing, and evaluating an agent powered by the Microsoft Copilot harness may consume Copilot Credits. Check with your administrator if you're uncertain about your organization's credit balance before starting.
 
 ## Exercise 1 - Create the Contoso policy agent
 
@@ -130,7 +130,7 @@ To complete this exercise, you need:
 
 1. After pasting the instructions, select **Save** to save the agent.
 
-1. In the **Preview** tab, send the message `What are the IT Help Desk hours?` to confirm the agent responds. You should see a response that states Monday through Friday, 8 AM to 6 PM. If the agent doesn't respond or returns an error, verify the instructions are saved and that your environment supports agents powered by the GitHub Copilot harness.
+1. In the **Preview** tab, send the message `What are the IT Help Desk hours?` to confirm the agent responds. You should see a response that states Monday through Friday, 8 AM to 6 PM. If the agent doesn't respond or returns an error, verify the instructions are saved and that your environment supports agents powered by the Microsoft Copilot harness.
 
 ### Task 1.3 - Create and publish the escalation specialist
 
@@ -174,7 +174,7 @@ The specialist's distinct description helps the main agent decide when to delega
 ## Exercise 2 - Create evaluation conversations
 
 > [!IMPORTANT]
-> The **Evaluate** feature for agents powered by the GitHub Copilot harness is in production-ready preview. Confirm it's available in your environment before proceeding. If Evaluate or the required test methods aren't enabled, complete Exercise 4, skip Exercise 5, and continue with Exercise 6. Validate using Preview and the published channel, and leave the automated-evaluation completion criteria unchecked. Record that automated evaluation of delegation remains incomplete; manual review or a response-text check isn't a substitute for **Capability use**.
+> The **Evaluate** feature for agents powered by the Microsoft Copilot harness is in production-ready preview. Confirm it's available in your environment before proceeding. If Evaluate or the required test methods aren't enabled, complete Exercise 4, skip Exercise 5, and continue with Exercise 6. Validate using Preview and the published channel, and leave the automated-evaluation completion criteria unchecked. Record that automated evaluation of delegation remains incomplete; manual review or a response-text check isn't a substitute for **Capability use**.
 
 You create four evaluation conversations that cover the most important scenarios for the support policy agent: a direct answer retained by the main agent, an ambiguous request requiring clarification, an out-of-scope boundary, and an escalation request that should delegate to the connected agent. You then create a separate evaluation to check whether the main agent calls the connected escalation specialist.
 

@@ -15,7 +15,7 @@ lab:
 
 ## Scenario
 
-In this exercise, you create the **Contoso Equipment Advisor**, an agent powered by the GitHub Copilot harness. You create a small SharePoint inventory list, add an equipment policy as knowledge, configure a SharePoint connector tool, upload a supplied recommendation skill, and refine the skill description after testing.
+In this exercise, you create the **Contoso Equipment Advisor**, an agent powered by the Microsoft Copilot harness. You create a small SharePoint inventory list, add an equipment policy as knowledge, configure a SharePoint connector tool, upload a supplied recommendation skill, and refine the skill description after testing.
 
 This exercise takes approximately **50 minutes** to complete.
 
@@ -45,7 +45,7 @@ To complete this exercise, you need:
 - Access to a solution in the environment if your organization requires agents to be created in a solution.
 
 > [!NOTE]
-> Building and testing an agent powered by the GitHub Copilot harness might consume Copilot Credits.
+> Building and testing an agent powered by the Microsoft Copilot harness might consume Copilot Credits.
 
 ## Exercise 1 - Create the equipment inventory
 

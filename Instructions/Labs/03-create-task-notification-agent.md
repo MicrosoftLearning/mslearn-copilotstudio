@@ -45,7 +45,7 @@ To complete this exercise, you need:
 - Access to a solution in the environment if your organization requires agents and workflows to be created in a solution.
 
 > [!NOTE]
-> Building and testing an agent powered by the GitHub Copilot harness might consume Copilot Credits.
+> Building and testing an agent powered by the Microsoft Copilot harness might consume Copilot Credits.
 
 ## Exercise 1 - Create the agent
 
