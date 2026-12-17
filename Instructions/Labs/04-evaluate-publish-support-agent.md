@@ -174,7 +174,7 @@ The specialist's distinct description helps the main agent decide when to delega
 ## Exercise 2 - Create evaluation conversations
 
 > [!IMPORTANT]
-> The **Evaluate** feature for agents powered by the Microsoft Copilot harness is in production-ready preview. Confirm it's available in your environment before proceeding. If Evaluate or the required test methods aren't enabled, complete Exercise 4, skip Exercise 5, and continue with Exercise 6. Validate using Preview and the published channel, and leave the automated-evaluation completion criteria unchecked. Record that automated evaluation of delegation remains incomplete; manual review or a response-text check isn't a substitute for **Capability use**.
+> The **Evaluate** feature for agents powered by the Microsoft Copilot harness is in production-ready preview. Confirm it's available in your environment before proceeding. If Evaluate or the required test methods aren't enabled, complete Exercise 4, skip Exercise 5, and continue with Exercise 6. Validate using Preview and the published trigger, and leave the automated-evaluation completion criteria unchecked. Record that automated evaluation of delegation remains incomplete; manual review or a response-text check isn't a substitute for **Capability use**.
 
 You create four evaluation conversations that cover the most important scenarios for the support policy agent: a direct answer retained by the main agent, an ambiguous request requiring clarification, an out-of-scope boundary, and an escalation request that should delegate to the connected agent. You then create a separate evaluation to check whether the main agent calls the connected escalation specialist.
 
@@ -393,17 +393,17 @@ A baseline run is the first evaluation run, before you correct the agent's instr
 > [!NOTE]
 > Copilot Studio saves each evaluation run separately. Compare baseline and corrected runs within each evaluation. If a baseline method already passed, record that it remained Pass rather than claiming it changed from Fail.
 
-## Exercise 6 - Add the Teams + Microsoft 365 channel and publish the agent
+## Exercise 6 - Add the Microsoft Teams trigger and publish the agent
 
-### Task 6.1 - Configure the Teams + Microsoft 365 channel and publish the agent
+### Task 6.1 - Configure the Microsoft Teams trigger and publish the agent
 
 1. On the **Build** page, select **Publish**.
 
-1. Select **+ Add channel**.
+1. Select **+ Add a trigger**.
 
-1. Select **Teams + Microsoft 365**.
+1. Select **Microsoft Teams**.
 
-1. Select **Microsoft Teams only**.
+1. Select **Chat with the agent**.
 
 1. On the **About info** tab, complete the following fields, where available:
 
@@ -412,7 +412,7 @@ A baseline run is the first evaluation run, before you correct the agent's instr
    | **Short description** | `Answers Contoso employee questions about IT and HR support policies.` |
    | **Long description** | `Use this agent to find answers about password resets, hardware issues, software requests, remote access, leave requests, benefits enrollment, and performance reviews.` |
 
-1. Select **Add channel**.
+1. Select **Add trigger**.
 
 1. Select **Publish agent**.
 
@@ -422,15 +422,15 @@ Choose the path that matches your organization's policy.
 
 **If your organization permits self-installation:**
 
-1. When the publishing confirmation appears, select **View in Teams + Microsoft 365** or **View in Microsoft Teams**.
+1. When the publishing confirmation appears, select **View in Microsoft Teams**.
 
-1. In the browser prompt to open Microsoft Teams, select **Cancel**, select **Use the web app instead**. If prompted, sign in with your lab account.
+1. In the browser prompt to open Microsoft Teams, select **Use the web app instead**. If prompted, sign in with your lab account.
 
 1. In Microsoft Teams, select **Add**. This action installs the agent in Microsoft Teams when Microsoft 365 availability is enabled.
 
 **If your organization requires administrator approval:**
 
-1. In the components panel, under **Channels**, select **Teams + Microsoft 365** or **View in Microsoft Teams**.
+1. In the components panel, under **Triggers**, select **Chat with the agent**.
 
 1. Select **Use and share**, and then select **Submit to org catalog** twice.
 
@@ -441,7 +441,7 @@ Choose the path that matches your organization's policy.
 1. Do not proceed to validation until the administrator confirms the agent is available in the catalog or is pre-installed for your account.
 
 > [!NOTE]
-> If tenant policy prevents installation and no administrator is available during the exercise, use Preview as the fallback validation path for the next task. Preview doesn't prove published-channel behavior. Record this limitation and complete channel validation with your administrator later.
+> If tenant policy prevents installation and no administrator is available during the exercise, use Preview as the fallback validation path for the next task. Preview doesn't prove published-trigger behavior. Record this limitation and complete trigger validation with your administrator later.
 
 ## Exercise 7 - Validate as the published user
 
@@ -496,9 +496,9 @@ You have completed this exercise when you can confirm all of the following:
 - [ ] The corrected instructions allow the main agent to delegate escalation requests to the connected specialist.
 - [ ] The corrected delegation evaluation returns Pass for both Capability use and Classification in the same run, confirming specialist invocation was successful and extension 4357 without conflicting guidance.
 - [ ] The corrected support release evaluation returns Classification Pass for all four conversations, including routine and out-of-scope requests that don't require an escalation contact.
-- [ ] The agent is published and the Teams + Microsoft 365 channel is added.
+- [ ] The agent is published and the Microsoft Teams trigger is added.
 - [ ] You accessed the agent in Microsoft Teams, contacted your administrator for approval, or documented the fallback validation path.
-- [ ] You validated in-scope answers, boundary behavior, and escalation behavior through the published Teams channel or the available fallback path.
+- [ ] You validated in-scope answers, boundary behavior, and escalation behavior through the published Teams trigger or the available fallback path.
 
 ## Clean up
 
